@@ -32,9 +32,17 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
           <a 
             href="/" 
             aria-label={navbar.homeAriaLabel} 
-            className="inline-flex items-center text-2xl sm:text-[1.75rem] font-(family-name:--font-serif-display) font-bold text-on-surface select-none tracking-tight [font-variation-settings:'opsz'_28,'wght'_700] hover:opacity-90 transition-opacity"
+            className="inline-flex items-center gap-2.5 text-xl sm:text-[1.5rem] font-(family-name:--font-serif-display) font-bold text-on-surface select-none tracking-tight [font-variation-settings:'opsz'_28,'wght'_700] hover:opacity-90 transition-opacity"
           >
-            {navbar.brandPrefix}<span className="text-primary">{navbar.brandSuffix}</span>
+            <img
+              src="/assets/logo.svg"
+              alt=""
+              aria-hidden="true"
+              className="w-8 h-8 sm:w-10 sm:h-10 shrink-0 object-contain"
+            />
+            <span>
+              {navbar.brandPrefix}<span className="text-primary">{navbar.brandSuffix}</span>
+            </span>
           </a>
 
           <button

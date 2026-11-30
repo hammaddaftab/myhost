@@ -57,7 +57,7 @@ export default function App() {
         {/* 2. Section 1: Process / How It Works (Simple 4-Step Process) */}
         <ProcessSection onOpenBooking={handleOpenBooking} />
 
-        {/* 4. Section 2: Differentiators / Why Choose MyHost (4 Core Pillars) */}
+        {/* 4. Section 2: Differentiators / Why Choose MyHostBase (4 Core Pillars) */}
         <DifferentiatorsSection
           onOpenBooking={handleOpenBooking}
           onOpenFreeFiveModal={handleOpenFreeFiveModal}

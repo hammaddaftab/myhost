@@ -49,7 +49,7 @@ export function ownerNotifyHtml(booking: Booking): string {
       🔔 New Lead: ${booking.type === 'calendar' ? 'Calendar Booking' : 'Direct Inquiry'}
     </h2>
     <p style="font-size: 14px; color: #4b5563;">
-      A new submission was received on the MyHost platform. Here are the details:
+      A new submission was received on the MyHostBase platform. Here are the details:
     </p>
     <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px;">
       <tbody>
@@ -57,7 +57,7 @@ export function ownerNotifyHtml(booking: Booking): string {
       </tbody>
     </table>
     <p style="font-size: 12px; color: #9ca3af; margin-top: 24px; margin-bottom: 0;">
-      Automated digest from MyHost API
+      Automated digest from MyHostBase API
     </p>
   </div>
 </body>

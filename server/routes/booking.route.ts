@@ -68,8 +68,8 @@ bookingRouter.post('/booking', async (req: Request, res: Response): Promise<void
     try {
       const clientSubject =
         savedBooking.type === 'calendar'
-          ? 'Your MyHost Consultation is Confirmed ✓'
-          : 'We received your message — MyHost';
+          ? 'Your MyHostBase Consultation is Confirmed ✓'
+          : 'We received your message — MyHostBase';
 
       await sendMail({
         to: savedBooking.email,
@@ -85,7 +85,7 @@ bookingRouter.post('/booking', async (req: Request, res: Response): Promise<void
     const ownerEmail = process.env.OWNER_EMAIL;
     if (ownerEmail) {
       try {
-        const ownerSubject = `[MyHost] New ${
+        const ownerSubject = `[MyHostBase] New ${
           savedBooking.type === 'calendar' ? 'Booking' : 'Inquiry'
         } — ${savedBooking.name}`;
 

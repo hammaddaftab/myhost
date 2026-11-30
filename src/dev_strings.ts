@@ -1,8 +1,8 @@
 export const devStrings = {
   "navbar": {
-    "brandPrefix": "My",
-    "brandSuffix": "Host",
-    "homeAriaLabel": "MyHost Home",
+    "brandPrefix": "MyHost",
+    "brandSuffix": "Base",
+    "homeAriaLabel": "MyHostBase Home",
     "bookAudit": "Book Free Audit"
   },
   "hero": {
@@ -122,7 +122,7 @@ export const devStrings = {
     ]
   },
   "differentiators": {
-    "eyebrow": "Why Choose MyHost",
+    "eyebrow": "Why Choose MyHostBase",
     "title": "Modern Co-Hosting Designed to Outperform Traditional Agencies",
     "description": "Substantially faster guest response times, proven review disputes, data-backed optimization, and dedicated in-house support.",
     "items": [
@@ -302,9 +302,9 @@ export const devStrings = {
         "duration": "5 Days to Complete Removal",
         "metricHighlight": "4.98★",
         "metricLabel": "Superhost Status Restored",
-        "summary": "A guest attempted to extort a full refund after an unauthorized party was halted. When they retaliated with a false 1-star review, MyHost intervened directly with platform Trust & Safety to have it completely removed.",
+        "summary": "A guest attempted to extort a full refund after an unauthorized party was halted. When they retaliated with a false 1-star review, MyHostBase intervened directly with platform Trust & Safety to have it completely removed.",
         "challenge": "Guest breached maximum occupancy rules with an unregistered event. Upon checkout, they retaliated with a fabricated 1-star cleanliness review threatening the host's Superhost status.",
-        "solution": "MyHost compiled timestamped exterior security camera logs, pre-check-in cleaning inspection photo proofs, and in-app message transcripts demonstrating an explicit refund demand.",
+        "solution": "MyHostBase compiled timestamped exterior security camera logs, pre-check-in cleaning inspection photo proofs, and in-app message transcripts demonstrating an explicit refund demand.",
         "result": "Airbnb confirmed violation of the Extortion & Retaliation Policy. The 1-star review was permanently expunged within 5 days, restoring the listing's 4.98-star rating."
       },
       {
@@ -315,7 +315,7 @@ export const devStrings = {
         "duration": "45 Days Post-Launch",
         "metricHighlight": "+38.4%",
         "metricLabel": "Booking Rate & RevPAR Lift",
-        "summary": "A 2-bedroom mountain chalet in Colorado was underperforming due to static pricing and sub-optimal photography. MyHost implemented algorithmic pricing and overhauled the listing metadata.",
+        "summary": "A 2-bedroom mountain chalet in Colorado was underperforming due to static pricing and sub-optimal photography. MyHostBase implemented algorithmic pricing and overhauled the listing metadata.",
         "challenge": "The listing suffered from a 42% weekday vacancy rate and relied on Airbnb's basic Smart Pricing, which undervalued peak ski weekend dates by up to $180/night.",
         "solution": "We re-sequenced the photo gallery to highlight the hot tub and mountain views in the first 5 slots, rewrote copy targeting remote work travelers, and calibrated dynamic pricing with local event demand.",
         "result": "Booking rate jumped by 38.4%, occupancy rose from 58% to 84%, and monthly booking revenue grew from $4,440 to $6,150."
@@ -328,7 +328,7 @@ export const devStrings = {
         "role": "Property Owner & Investor",
         "location": "Scottsdale, AZ • 3 Properties",
         "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
-        "quote": "Handing over my guest comms to MyHost was the single highest-ROI decision I made this year. My response time dropped from 4 hours to 4 minutes, and our occupancy jumped from 62% to 88%. The Free-First-5 stays made trying them completely painless.",
+        "quote": "Handing over my guest comms to MyHostBase was the single highest-ROI decision I made this year. My response time dropped from 4 hours to 4 minutes, and our occupancy jumped from 62% to 88%. The Free-First-5 stays made trying them completely painless.",
         "rating": 5,
         "stats": [
           {
@@ -357,7 +357,7 @@ export const devStrings = {
         "role": "Full-Time Real Estate Operator",
         "location": "Austin, TX • 6 Units",
         "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80",
-        "quote": "When an unruly guest threatened a 1-star review unless I refunded their entire $1,800 stay, MyHost took control. They documented the extortion and had the review removed in 5 days. Unbelievable peace of mind.",
+        "quote": "When an unruly guest threatened a 1-star review unless I refunded their entire $1,800 stay, MyHostBase took control. They documented the extortion and had the review removed in 5 days. Unbelievable peace of mind.",
         "rating": 5,
         "stats": [
           {
@@ -386,7 +386,7 @@ export const devStrings = {
         "role": "Boutique STR Hosts",
         "location": "Smoky Mountains, TN • 2 Cabins",
         "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
-        "quote": "We were skeptical about dynamic pricing until MyHost showed us our weekday gap analysis. They re-calibrated our rates for local concert weekends and seasonal leaf-peepers. Our RevPAR is up 31% year over year.",
+        "quote": "We were skeptical about dynamic pricing until MyHostBase showed us our weekday gap analysis. They re-calibrated our rates for local concert weekends and seasonal leaf-peepers. Our RevPAR is up 31% year over year.",
         "rating": 5,
         "stats": [
           {
@@ -414,7 +414,7 @@ export const devStrings = {
   "aboutTrust": {
     "eyebrow": "About & Trust",
     "title": "Built by Seasoned Superhosts for Serious Property Investors",
-    "companyHistory": "We started MyHost because traditional management agencies charge 25–40% while delivering generic call-center messaging and ignoring unfair reviews. We created a modern, data-backed co-hosting partner.",
+    "companyHistory": "We started MyHostBase because traditional management agencies charge 25–40% while delivering generic call-center messaging and ignoring unfair reviews. We created a modern, data-backed co-hosting partner.",
     "founderBiography": "Founded by former Airbnb Superhost Ambassadors and revenue managers who scaled personal 8-figure vacation rental portfolios.",
     "certificationsTitle": "Industry Certifications & Software Integrations",
     "credentials": [
@@ -496,7 +496,7 @@ export const devStrings = {
     "whatYoullLearn": "What You'll Learn:",
     "modalClose": "Close Guide",
     "modalKeyTakeaways": "Key Takeaways",
-    "modalAuthorNote": "Published by MyHost STR Research & Compliance Team",
+    "modalAuthorNote": "Published by MyHostBase STR Research & Compliance Team",
     "posts": [
       {
         "id": "blog-1",
@@ -559,7 +559,7 @@ export const devStrings = {
   },
   "faq": {
     "eyebrow": "Frequently Asked Questions",
-    "title": "Everything You Need to Know About Co-Hosting With MyHost",
+    "title": "Everything You Need to Know About Co-Hosting With MyHostBase",
     "description": "Straight answers to common questions about platform channels, review dispute removal, payouts, and our Free-First-5 stays guarantee.",
     "searchPlaceholder": "Search frequently asked questions...",
     "categories": [
@@ -669,7 +669,7 @@ export const devStrings = {
       "phoneDesc": "+1 (800) 555-HOST",
       "whatsApp": {
         "phone": "+1 (415) 890-4678",
-        "text": "Hi MyHost, I'd like to learn more about your services."
+        "text": "Hi MyHostBase, I'd like to learn more about your services."
       },
       "whatsAppTitle": "WhatsApp",
       "whatsAppBadge": "Instant",
@@ -684,9 +684,9 @@ export const devStrings = {
     }
   },
   "footer": {
-    "brandPrefix": "My",
-    "brandSuffix": "Host",
-    "homeAriaLabel": "MyHost Home",
+    "brandPrefix": "MyHost",
+    "brandSuffix": "Base",
+    "homeAriaLabel": "MyHostBase Home",
     "mission": "Empowering Airbnb, VRBO, and vacation rental hosts with sub-5m guest response times, policy-backed review defense, and algorithmic dynamic pricing.",
     "statusActive": "All Operations Queues Active",
     "statusSla": "SLA: 3.4m",
@@ -699,7 +699,7 @@ export const devStrings = {
         "href": "#how-it-works"
       },
       {
-        "label": "Why Choose MyHost",
+        "label": "Why Choose MyHostBase",
         "href": "#why-myhost"
       },
       {
@@ -750,7 +750,7 @@ export const devStrings = {
     "operationalEmail": "hammaddaftab@gmail.com",
     "emailMailto": "mailto:hammaddaftab@gmail.com",
     "availability": "Operating 24/7/365 across all North American and European time zones.",
-    "copyright": "MyHost Technologies Inc. All rights reserved. MyHost is an independent co-hosting and revenue management service and is not affiliated with Airbnb, Inc. or VRBO.",
+    "copyright": "MyHostBase Technologies Inc. All rights reserved. MyHostBase is an independent co-hosting and revenue management service and is not affiliated with Airbnb, Inc. or VRBO.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Co-Hosting",
     "disputeGuidelines": "Review Dispute Guidelines",

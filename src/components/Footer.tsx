@@ -19,9 +19,17 @@ export default function Footer() {
             <a 
               href="/" 
               aria-label={f.homeAriaLabel} 
-              className="inline-flex items-center text-brand-logo font-(family-name:--font-serif-display) text-inverse-on-surface select-none [font-variation-settings:'opsz'_14,'wght'_700]"
+              className="inline-flex items-center gap-2.5 text-brand-logo font-(family-name:--font-serif-display) text-inverse-on-surface select-none [font-variation-settings:'opsz'_14,'wght'_700] hover:opacity-90 transition-opacity"
             >
-              {f.brandPrefix}<span className="text-primary">{f.brandSuffix}</span>
+              <img
+                src="/assets/logo.svg"
+                alt=""
+                aria-hidden="true"
+                className="w-8 h-8 shrink-0 object-contain"
+              />
+              <span>
+                {f.brandPrefix}<span className="text-primary">{f.brandSuffix}</span>
+              </span>
             </a>
 
             <p className="text-xs text-inverse-on-surface/70 max-w-sm leading-relaxed">

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="MyHostBase Logo">
+  <defs>
+    <!-- Mask to cut out the 4-pane window so it stays genuinely transparent on any background -->
+    <mask id="house-window-cutout">
+      <rect x="0" y="0" width="100" height="100" fill="white" />
+      <!-- Top-left pane -->
+      <path d="M35.5 55.2 C35.5 53.7 36.7 52.5 38.2 52.5 L40.8 52.5 L40.8 57.7 L35.5 57.7 Z" fill="black" />
+      <!-- Top-right pane -->
+      <path d="M42.7 52.5 L45.3 52.5 C46.8 52.5 48.0 53.7 48.0 55.2 L48.0 57.7 L42.7 57.7 Z" fill="black" />
+      <!-- Bottom-left pane -->
+      <path d="M35.5 59.6 L40.8 59.6 L40.8 64.8 L38.2 64.8 C36.7 64.8 35.5 63.6 35.5 62.1 Z" fill="black" />
+      <!-- Bottom-right pane -->
+      <path d="M42.7 59.6 L48.0 59.6 L48.0 62.1 C48.0 63.6 46.8 64.8 45.3 64.8 L42.7 64.8 Z" fill="black" />
+    </mask>
+  </defs>
+
+  <!-- Outer Gold Diamond Border -->
+  <polygon
+    points="50,2.5 97.5,50 50,97.5 2.5,50"
+    stroke="#EEB12B"
+    stroke-width="1.8"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Middle Berry-Pink Diamond Border -->
+  <polygon
+    points="50,6.4 93.6,50 50,93.6 6.4,50"
+    stroke="#C93965"
+    stroke-width="2.7"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Inner Thin Berry-Pink Diamond Border -->
+  <polygon
+    points="50,10.2 89.8,50 50,89.8 10.2,50"
+    stroke="#C93965"
+    stroke-width="0.95"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Sun peeking behind right roof & chimney -->
+  <circle cx="64.5" cy="34.5" r="6.7" fill="#EEB12B" />
+
+  <!-- House Silhouette (with transparent 4-pane window cutout) -->
+  <g mask="url(#house-window-cutout)">
+    <!-- Chimney -->
+    <rect x="61.2" y="34.2" width="5.4" height="12.5" rx="0.6" fill="#C93965" />
+
+    <!-- Roof with overhangs -->
+    <path
+      d="M50 27.6 L75.6 50.2 C76.6 51.1 76.0 52.6 74.7 52.6 L25.3 52.6 C24.0 52.6 23.4 51.1 24.4 50.2 Z"
+      fill="#C93965"
+    />
+
+    <!-- Main House Body -->
+    <rect x="30.2" y="49.5" width="39.6" height="21.0" fill="#C93965" />
+
+    <!-- Base Foundation Ledge -->
+    <rect x="24.2" y="69.2" width="51.6" height="2.8" rx="1.4" fill="#C93965" />
+  </g>
+
+  <!-- Arched Gold Door -->
+  <path
+    d="M53.3 69.2 L53.3 58.6 C53.3 55.3 55.9 52.8 59.0 52.8 C62.1 52.8 64.7 55.3 64.7 58.6 L64.7 69.2 Z"
+    fill="#EEB12B"
+  />
+
+  <!-- Gold Wave underneath the house (symmetrical, centered inside diamond) -->
+  <path
+    d="M38.2 77.4 C40.8 74.6 44.2 74.6 46.8 77.2 C48.8 79.2 51.2 79.2 53.2 77.2 C55.8 74.6 59.2 74.6 61.8 77.4"
+    stroke="#EEB12B"
+    stroke-width="2.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

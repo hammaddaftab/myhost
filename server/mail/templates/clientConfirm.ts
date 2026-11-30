@@ -12,7 +12,7 @@ export function clientConfirmHtml(booking: Booking): string {
 </head>
 <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f9fafb; margin: 0; padding: 24px; color: #111827;">
   <div style="max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 12px; border: 1px solid #e5e7eb; padding: 32px;">
-    <h2 style="margin-top: 0; color: #047857; font-size: 24px;">Your MyHost Consultation is Confirmed!</h2>
+    <h2 style="margin-top: 0; color: #047857; font-size: 24px;">Your MyHostBase Consultation is Confirmed!</h2>
     <p style="font-size: 16px; line-height: 24px;">Hi ${booking.name},</p>
     <p style="font-size: 15px; line-height: 22px; color: #374151;">
       We're excited to connect with you. We've reserved your 15-minute listing audit and strategy session:
@@ -32,7 +32,7 @@ export function clientConfirmHtml(booking: Booking): string {
     </p>
     <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 24px 0;" />
     <p style="font-size: 12px; color: #9ca3af; margin-bottom: 0;">
-      MyHost Co-Hosting Platform • ${contactEmail}
+      MyHostBase Co-Hosting Platform • ${contactEmail}
     </p>
   </div>
 </body>
@@ -50,10 +50,10 @@ export function clientConfirmHtml(booking: Booking): string {
 </head>
 <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f9fafb; margin: 0; padding: 24px; color: #111827;">
   <div style="max-width: 600px; margin: 0 auto; background: #ffffff; border-radius: 12px; border: 1px solid #e5e7eb; padding: 32px;">
-    <h2 style="margin-top: 0; color: #047857; font-size: 24px;">We Received Your Message — MyHost</h2>
+    <h2 style="margin-top: 0; color: #047857; font-size: 24px;">We Received Your Message — MyHostBase</h2>
     <p style="font-size: 16px; line-height: 24px;">Hi ${booking.name},</p>
     <p style="font-size: 15px; line-height: 22px; color: #374151;">
-      Thank you for reaching out to MyHost. Our on-duty short-term rental strategist has received your inquiry and is reviewing the details.
+      Thank you for reaching out to MyHostBase. Our on-duty short-term rental strategist has received your inquiry and is reviewing the details.
     </p>
     <div style="background-color: #ecfdf5; border-left: 4px solid #10b981; border-radius: 4px; padding: 12px 16px; margin: 20px 0;">
       <p style="margin: 0; font-size: 14px; color: #065f46; font-weight: 500;">
@@ -65,7 +65,7 @@ export function clientConfirmHtml(booking: Booking): string {
     </p>
     <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 24px 0;" />
     <p style="font-size: 12px; color: #9ca3af; margin-bottom: 0;">
-      MyHost Co-Hosting Platform • ${contactEmail}
+      MyHostBase Co-Hosting Platform • ${contactEmail}
     </p>
   </div>
 </body>

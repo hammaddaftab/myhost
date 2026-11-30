@@ -24,7 +24,7 @@ export async function sendMail({ to, subject, html }: SendMailOptions) {
   logger.info(`Sending email to <${to}>: "${subject}"`);
   try {
     const info = await transporter.sendMail({
-      from: `"MyHost" <${process.env.MAIL_USER}>`,
+      from: `"MyHostBase" <${process.env.MAIL_USER}>`,
       to,
       subject,
       html

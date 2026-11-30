@@ -170,7 +170,7 @@ export default function SocialProofSection({ onOpenBooking, onOpenFreeFiveModal 
               <span>Host Testimonials & Hard Performance Metrics</span>
             </h3>
             <p className="text-xs sm:text-sm text-on-surface-variant mt-0.5">
-              Before and after metrics from active property owners utilizing MyHost co-hosting.
+              Before and after metrics from active property owners utilizing MyHostBase co-hosting.
             </p>
           </div>
 
@@ -196,7 +196,7 @@ export default function SocialProofSection({ onOpenBooking, onOpenFreeFiveModal 
                   {/* Before / After Stats Table */}
                   <div className="pt-4 border-t border-outline-variant/40 mb-4 space-y-2">
                     <p className="text-[10px] uppercase font-bold tracking-wider text-on-surface-variant">
-                      Before vs After MyHost:
+                      Before vs After MyHostBase:
                     </p>
                     {t.stats.map((st, sIdx) => {
                       const isHighlighted = sIdx === 0;

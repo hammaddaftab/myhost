@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 3001;
 
 async function startServer() {
   try {
-    logger.info('Starting MyHost backend server...');
+    logger.info('Starting MyHostBase backend server...');
     await getDataSource();
     logger.info('Database initialized successfully.');
 
