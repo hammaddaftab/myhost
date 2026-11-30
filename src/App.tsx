@@ -12,6 +12,7 @@ import BookingContactSection from './components/BookingContactSection';
 import Footer from './components/Footer';
 import FreeFirstFiveModal from './components/FreeFirstFiveModal';
 import NotificationToast from './components/NotificationToast';
+import ThemeComparePill from './components/ThemeComparePill';
 
 export default function App() {
   const [isFreeFiveModalOpen, setIsFreeFiveModalOpen] = useState(false);
@@ -106,6 +107,9 @@ export default function App() {
         message={toastMessage}
         onClose={() => setToastMessage(null)}
       />
+
+      {/* Hidden-by-default theme preview switcher (only shown when ?theme=a|b is in the URL) */}
+      <ThemeComparePill />
     </div>
   );
 }

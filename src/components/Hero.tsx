@@ -16,10 +16,10 @@ export default function Hero({ onOpenFreeFiveModal }: HeroProps) {
         
         {/* Top: Introductory Promo Card per exact specification */}
         <div className="mb-8 max-w-4xl mx-auto">
-          <div className="p-4 sm:p-5 rounded-2xl bg-primary-container/30 border border-primary/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="p-4 sm:p-5 rounded-2xl bg-secondary-container/30 border border-primary/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="space-y-1 text-left">
               <div className="flex items-center gap-2">
-                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-primary-container text-on-primary-container border border-primary/30">
+                <span className="px-2.5 py-0.5 rounded-full text-[10px] font-bold tracking-wider uppercase bg-secondary-container text-on-secondary-container border border-primary/30">
                   {hero.promoBadge}
                 </span>
               </div>

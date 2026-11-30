@@ -31,46 +31,46 @@
   --text-headline-section--font-weight: 700;
 
   /* ==========================================================================
-     Material Design 3 Tokens — Light Scheme (Seed: #059669)
+     Material Design 3 Tokens — Light Scheme (Pink, Yellow & White)
      ========================================================================== */
 
-  /* Primary Palette Roles */
-  --color-primary: #216A4D;
-  --color-surface-tint: #216A4D;
+  /* Primary Palette Roles (Pink primary + Yellow container) */
+  --color-primary: #F23D84;
+  --color-surface-tint: #F23D84;
   --color-on-primary: #FFFFFF;
-  --color-primary-container: #A9F2CC;
-  --color-on-primary-container: #005137;
-  --color-inverse-primary: #8ED5B1;
+  --color-primary-container: #FDE68A;
+  --color-on-primary-container: #5C3D00;
+  --color-inverse-primary: #F48FB1;
 
   /* Primary Fixed Roles */
-  --color-primary-fixed: #A9F2CC;
-  --color-on-primary-fixed: #002114;
-  --color-primary-fixed-dim: #8ED5B1;
-  --color-on-primary-fixed-variant: #005137;
+  --color-primary-fixed: #FDE68A;
+  --color-on-primary-fixed: #3B2500;
+  --color-primary-fixed-dim: #FACC15;
+  --color-on-primary-fixed-variant: #5C3D00;
 
-  /* Secondary Palette Roles */
-  --color-secondary: #4D6357;
+  /* Secondary Palette Roles (Warm Gold / Yellow Promo Accent) */
+  --color-secondary: #9A6B00;
   --color-on-secondary: #FFFFFF;
-  --color-secondary-container: #CFE9D9;
-  --color-on-secondary-container: #364B40;
+  --color-secondary-container: #FDE68A;
+  --color-on-secondary-container: #5C3D00;
 
   /* Secondary Fixed Roles */
-  --color-secondary-fixed: #CFE9D9;
-  --color-on-secondary-fixed: #0A1F16;
-  --color-secondary-fixed-dim: #B4CCBD;
-  --color-on-secondary-fixed-variant: #364B40;
+  --color-secondary-fixed: #FEF3C7;
+  --color-on-secondary-fixed: #2D1E00;
+  --color-secondary-fixed-dim: #FDE047;
+  --color-on-secondary-fixed-variant: #4A3200;
 
-  /* Tertiary Palette Roles */
-  --color-tertiary: #3D6473;
+  /* Tertiary Palette Roles (Soft Blush) */
+  --color-tertiary: #9D174D;
   --color-on-tertiary: #FFFFFF;
-  --color-tertiary-container: #C1E9FB;
-  --color-on-tertiary-container: #244C5A;
+  --color-tertiary-container: #FCE7F3;
+  --color-on-tertiary-container: #500724;
 
   /* Tertiary Fixed Roles */
-  --color-tertiary-fixed: #C1E9FB;
-  --color-on-tertiary-fixed: #001F29;
-  --color-tertiary-fixed-dim: #A5CCDE;
-  --color-on-tertiary-fixed-variant: #244C5A;
+  --color-tertiary-fixed: #FCE7F3;
+  --color-on-tertiary-fixed: #3B041A;
+  --color-tertiary-fixed-dim: #F9A8D4;
+  --color-on-tertiary-fixed-variant: #500724;
 
   /* Error Roles */
   --color-error: #BA1A1A;
@@ -78,34 +78,56 @@
   --color-error-container: #FFDAD6;
   --color-on-error-container: #93000A;
 
-  /* Background & Surface Roles */
-  --color-background: #F5FBF5;
-  --color-on-background: #171D19;
-  --color-surface: #F5FBF5;
-  --color-on-surface: #171D19;
-  --color-surface-variant: #DCE5DD;
-  --color-on-surface-variant: #404943;
-  --color-surface-dim: #D6DBD6;
-  --color-surface-bright: #F5FBF5;
+  /* Background & Surface Roles (Crisp White + Warm Neutrals) */
+  --color-background: #FFFFFF;
+  --color-on-background: #1F1A1C;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #1F1A1C;
+  --color-surface-variant: #F3ECEF;
+  --color-on-surface-variant: #524349;
+  --color-surface-dim: #E4DCDF;
+  --color-surface-bright: #FFFFFF;
 
   /* MD3 Light Mode Tonal Elevation Scale (Containment / Elevation hierarchy) */
   --color-surface-container-lowest: #FFFFFF;
-  --color-surface-container-low: #F0F5EF;
-  --color-surface-container: #EAEFE9;
-  --color-surface-container-high: #E4EAE4;
-  --color-surface-container-highest: #DEE4DE;
+  --color-surface-container-low: #FDFBFC;
+  --color-surface-container: #F9F5F7;
+  --color-surface-container-high: #F3EDF0;
+  --color-surface-container-highest: #EDE5E9;
 
   /* Outline & Scrim Roles */
-  --color-outline: #707973;
-  --color-outline-variant: #BFC9C1;
+  --color-outline: #837379;
+  --color-outline-variant: #D7C9CF;
   --color-shadow: #000000;
   --color-scrim: #000000;
-  --color-inverse-surface: #2C322E;
-  --color-inverse-on-surface: #EDF2EC;
+  --color-inverse-surface: #2B2125;
+  --color-inverse-on-surface: #FAF2F5;
 
   /* Elevation Shadows */
   --shadow-elevation-1: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
   --shadow-elevation-2: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* ==========================================================================
+   Theme B Preview (?theme=b): Blush Pink containers + Yellow promo accents
+   ========================================================================== */
+[data-theme="b"] {
+  --color-primary-container: #FCE7F3;
+  --color-on-primary-container: #831843;
+  --color-primary-fixed: #FCE7F3;
+  --color-on-primary-fixed: #500724;
+  --color-primary-fixed-dim: #F9A8D4;
+  --color-on-primary-fixed-variant: #831843;
+
+  --color-secondary: #B45309;
+  --color-secondary-container: #FDE68A;
+  --color-on-secondary-container: #5C3D00;
+}
+
+/* Primary Pink Shade Preview (?pink=aa): 4.59:1 AA contrast variant */
+[data-pink="aa"] {
+  --color-primary: #DE246C;
+  --color-surface-tint: #DE246C;
 }
 
 /* Custom Utilities & Polish */
