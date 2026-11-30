@@ -1,8 +1,10 @@
 import { Phone, Mail, ArrowUp } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent, getContactLinks } from '../content';
 
 export default function Footer() {
-  const { footer: f } = strings;
+  const { footer: f } = uiStrings;
+  const { contact } = clientContent;
+  const { phoneTel, footerEmailMailto } = getContactLinks(contact);
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -76,16 +78,16 @@ export default function Footer() {
           <div className="space-y-3">
             <p className="text-xs uppercase font-bold tracking-wider text-inverse-on-surface">{f.colContactTitle}</p>
             <ul className="space-y-2">
-              {f.phoneNumber && (
+              {contact.phoneNumber && (
                 <li className="flex items-center gap-2">
                   <Phone className="w-3.5 h-3.5 text-primary" />
-                  <a href={(f as any).phoneTel || `tel:${f.phoneNumber.replace(/[^0-9+]/g, '')}`} className="hover:text-primary transition-colors">{f.phoneNumber}</a>
+                  <a href={phoneTel} className="hover:text-primary transition-colors">{contact.phoneNumber}</a>
                 </li>
               )}
-              {f.operationalEmail && (
+              {contact.operationalEmail && (
                 <li className="flex items-center gap-2">
                   <Mail className="w-3.5 h-3.5 text-primary" />
-                  <a href={(f as any).emailMailto || `mailto:${f.operationalEmail}`} className="hover:text-primary transition-colors">{f.operationalEmail}</a>
+                  <a href={footerEmailMailto} className="hover:text-primary transition-colors">{contact.operationalEmail}</a>
                 </li>
               )}
               <li className="pt-2 text-[11px] text-inverse-on-surface/50">

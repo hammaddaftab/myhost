@@ -7,7 +7,7 @@ import {
   CheckCircle2, 
   Calendar
 } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent } from '../content';
 
 interface SocialProofSectionProps {
   onOpenBooking: (mode?: 'calendar' | 'form') => void;
@@ -15,9 +15,9 @@ interface SocialProofSectionProps {
 }
 
 export default function SocialProofSection({ onOpenBooking, onOpenFreeFiveModal }: SocialProofSectionProps) {
-  const { socialProof: sp } = strings;
-  const caseStudies = sp.caseStudies;
-  const testimonials = sp.testimonials;
+  const { socialProof: sp } = uiStrings;
+  const caseStudies = clientContent.caseStudies;
+  const testimonials = clientContent.testimonials;
 
   const [selectedCaseId, setSelectedCaseId] = useState<string>(caseStudies[0].id);
   const activeCase = caseStudies.find((c) => c.id === selectedCaseId) || caseStudies[0];

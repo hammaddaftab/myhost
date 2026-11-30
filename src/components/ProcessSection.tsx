@@ -5,14 +5,14 @@ import {
   Headphones, 
   BarChart3 
 } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings } from '../content';
 
 interface ProcessSectionProps {
   onOpenBooking?: () => void;
 }
 
 export default function ProcessSection({ onOpenBooking: _onOpenBooking }: ProcessSectionProps = {}) {
-  const { process: p } = strings;
+  const { process: p } = uiStrings;
   const processSteps = p.steps;
 
   const getStepIcon = (step: number) => {

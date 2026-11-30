@@ -1,15 +1,15 @@
 import { useState } from 'react';
 import { SectionHeader } from './SectionHeader';
 import { ChevronDown, HelpCircle, Search } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent } from '../content';
 
 interface FAQSectionProps {
   onOpenBooking?: (mode?: 'calendar' | 'form') => void;
 }
 
 export default function FAQSection({ onOpenBooking }: FAQSectionProps = {}) {
-  const { faq: f } = strings;
-  const faqs = f.items;
+  const { faq: f } = uiStrings;
+  const faqs = clientContent.faqItems;
 
   const [openId, setOpenId] = useState<string>(faqs[0].id);
   const [searchQuery, setSearchQuery] = useState<string>('');

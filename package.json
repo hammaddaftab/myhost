@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "server": "tsx server/index.ts",
-    "build": "tsc -b && vite build",
+    "check:content": "tsx scripts/check-content.ts",
+    "build": "npm run check:content && tsc -b && vite build",
+    "build:preview": "USE_MOCK_CONTENT=true tsc -b && USE_MOCK_CONTENT=true vite build",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -1,7 +1,7 @@
 import { PricingPlan, Testimonial, CaseStudy, ProcessStep, Differentiator, FAQItem, BlogPost } from '../types';
-import { strings } from '../strings';
+import { uiStrings, clientContent } from '../content';
 
-export const PROCESS_STEPS: ProcessStep[] = strings.process.steps.map(s => ({
+export const PROCESS_STEPS: ProcessStep[] = uiStrings.process.steps.map(s => ({
   step: s.step,
   title: s.title,
   subtitle: s.subtitle,
@@ -10,24 +10,24 @@ export const PROCESS_STEPS: ProcessStep[] = strings.process.steps.map(s => ({
   duration: (s as { duration?: string }).duration
 }));
 
-export const DIFFERENTIATORS: Differentiator[] = strings.differentiators.items.map(d => ({
+export const DIFFERENTIATORS: Differentiator[] = uiStrings.differentiators.items.map(d => ({
   title: d.title,
   subtitle: d.subtitle,
   description: d.description,
   iconName: d.iconName,
   highlights: d.highlights ? [...d.highlights] : undefined,
-  assets: (d as { assets?: { src: string; alt: string; label?: string }[] }).assets
-    ? [...(d as { assets?: { src: string; alt: string; label?: string }[] }).assets!]
+  assets: (d as { assets?: readonly { src: string; alt: string; label?: string }[] }).assets
+    ? [...(d as { assets?: readonly { src: string; alt: string; label?: string }[] }).assets!]
     : undefined
 }));
 
-export const PRICING_PLANS: PricingPlan[] = strings.pricing.plans.map(p => ({
+export const PRICING_PLANS: PricingPlan[] = clientContent.pricingPlans.map(p => ({
   id: p.id,
   name: p.name,
   tagline: p.tagline,
-  priceMonthly: p.priceMonthly ?? 0,
-  priceAnnual: p.priceAnnual ?? 0,
-  percentageRate: p.percentageRate ?? undefined,
+  priceMonthly: p.priceMonthly,
+  priceAnnual: p.priceAnnual,
+  percentageRate: p.percentageRate,
   description: p.description,
   features: [...p.features],
   ctaText: p.ctaText,
@@ -35,19 +35,19 @@ export const PRICING_PLANS: PricingPlan[] = strings.pricing.plans.map(p => ({
 }));
 
 export const FREE_FIRST_FIVE_TERMS = {
-  headline: strings.pricing.freeTrialBanner.headline,
-  subheadline: strings.pricing.freeTrialBanner.subheadline,
-  badge: strings.pricing.freeTrialBanner.badge,
-  terms: [...strings.pricing.freeTrialBanner.terms]
+  headline: uiStrings.pricing.freeTrialBanner.headline,
+  subheadline: uiStrings.pricing.freeTrialBanner.subheadline,
+  badge: uiStrings.pricing.freeTrialBanner.badge,
+  terms: [...uiStrings.pricing.freeTrialBanner.terms]
 };
 
-export const CASE_STUDIES: CaseStudy[] = strings.socialProof.caseStudies.map(cs => ({
+export const CASE_STUDIES: CaseStudy[] = clientContent.caseStudies.map(cs => ({
   id: cs.id,
   tag: cs.tag,
   title: cs.title,
-  platform: cs.platform as 'Airbnb' | 'VRBO' | 'Multi-Platform',
+  platform: cs.platform,
   duration: cs.duration,
-  metricHighlight: cs.metricHighlight ?? '',
+  metricHighlight: cs.metricHighlight,
   metricLabel: cs.metricLabel,
   summary: cs.summary,
   challenge: cs.challenge,
@@ -55,41 +55,41 @@ export const CASE_STUDIES: CaseStudy[] = strings.socialProof.caseStudies.map(cs 
   result: cs.result
 }));
 
-export const TESTIMONIALS: Testimonial[] = strings.socialProof.testimonials.map(t => ({
+export const TESTIMONIALS: Testimonial[] = clientContent.testimonials.map(t => ({
   id: t.id,
-  author: t.author ?? '',
+  author: t.author,
   role: t.role,
   location: t.location,
   avatar: t.avatar,
-  quote: t.quote ?? '',
+  quote: t.quote,
   rating: t.rating,
   stats: t.stats.map(s => ({
     label: s.label,
-    value: s.value ?? '',
-    before: s.before ?? undefined,
-    after: s.after ?? undefined
+    value: s.value,
+    before: s.before,
+    after: s.after
   }))
 }));
 
-export const FAQS: FAQItem[] = strings.faq.items.map(f => ({
+export const FAQS: FAQItem[] = clientContent.faqItems.map(f => ({
   id: f.id,
-  category: f.category as 'General' | 'Reviews' | 'Pricing' | 'Operations',
+  category: f.category,
   question: f.question,
-  answer: f.answer ?? ''
+  answer: f.answer
 }));
 
-export const BLOG_POSTS: BlogPost[] = strings.resources.posts.map(b => ({
+export const BLOG_POSTS: BlogPost[] = uiStrings.resources.posts.map(b => ({
   id: b.id,
-  title: b.title ?? '',
+  title: b.title,
   category: b.category,
   readTime: b.readTime,
   date: b.date,
-  excerpt: b.excerpt ?? '',
+  excerpt: b.excerpt,
   tags: [...b.tags],
   highlights: b.highlights ? [...b.highlights] : []
 }));
 
-export const TRUST_BADGES = (strings.aboutTrust.partnerLogoList ?? []).map(tb => ({
+export const TRUST_BADGES = clientContent.aboutTrust.partnerLogoList.map(tb => ({
   name: tb.name,
   label: tb.label,
   metric: tb.metric

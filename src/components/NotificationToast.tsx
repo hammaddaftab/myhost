@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { CheckCircle2, X } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings } from '../content';
 
 interface NotificationToastProps {
   message: string | null;
@@ -8,7 +8,7 @@ interface NotificationToastProps {
 }
 
 export default function NotificationToast({ message, onClose }: NotificationToastProps) {
-  const { notificationToast: nt } = strings;
+  const { notificationToast: nt } = uiStrings;
 
   useEffect(() => {
     if (!message) return;

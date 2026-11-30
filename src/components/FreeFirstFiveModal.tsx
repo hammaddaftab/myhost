@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { X, Check, ArrowRight, CheckCircle2, Loader2, AlertCircle } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings } from '../content';
 import InternationalPhoneInput from './InternationalPhoneInput';
 import { validateInternationalPhone } from '../utils/phoneUtils';
 
@@ -11,7 +11,7 @@ interface FreeFirstFiveModalProps {
 }
 
 export default function FreeFirstFiveModal({ isOpen, onClose, onSuccess }: FreeFirstFiveModalProps) {
-  const { freeFirstFiveModal: m, pricing } = strings;
+  const { freeFirstFiveModal: m, pricing } = uiStrings;
   const [form, setForm] = useState({
     name: '',
     email: '',

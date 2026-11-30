@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Calendar } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings } from '../content';
 
 interface NavbarProps {
   onOpenBooking: (mode?: 'calendar' | 'form') => void;
@@ -9,7 +9,7 @@ interface NavbarProps {
 
 export default function Navbar({ onOpenBooking }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
-  const { navbar } = strings;
+  const { navbar } = uiStrings;
 
   useEffect(() => {
     const handleScroll = () => {

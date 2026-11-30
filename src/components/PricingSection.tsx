@@ -4,7 +4,7 @@ import {
   Check, 
   ArrowRight
 } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent } from '../content';
 
 interface PricingSectionProps {
   onOpenBooking: (mode?: 'calendar' | 'form') => void;
@@ -15,8 +15,8 @@ export default function PricingSection({ onOpenBooking, onOpenFreeFiveModal }: P
   const [billingCycle, setBillingCycle] = useState<'annual' | 'monthly'>('monthly');
   const [pricingModel, setPricingModel] = useState<'flat' | 'percentage'>('flat');
 
-  const { pricing: p } = strings;
-  const pricingPlans = p.plans;
+  const { pricing: p } = uiStrings;
+  const pricingPlans = clientContent.pricingPlans;
 
   return (
     <section id="pricing" className="py-20 bg-surface border-t border-outline-variant/40">

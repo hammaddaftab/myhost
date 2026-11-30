@@ -2,13 +2,13 @@ import { useState } from 'react';
 import { SectionHeader } from './SectionHeader';
 import { BlogPost } from '../types';
 import { BookOpen, ArrowRight, X, Clock, Tag, CheckCircle2 } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings } from '../content';
 
 export default function ResourcesSection() {
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
   const [activeCategory, setActiveCategory] = useState<string>('All');
 
-  const { resources: r } = strings;
+  const { resources: r } = uiStrings;
   const categories = r.categories;
   const posts: BlogPost[] = r.posts.map(p => ({
     id: p.id,
@@ -173,7 +173,7 @@ export default function ResourcesSection() {
                   onClick={() => setSelectedPost(null)}
                   className="px-5 py-2.5 rounded-xl text-xs font-semibold text-on-primary bg-primary hover:opacity-90 transition-colors"
                 >
-                  {strings.navbar.bookAudit}
+                  {uiStrings.navbar.bookAudit}
                 </a>
               </div>
             </div>

@@ -1,8 +1,9 @@
 import { CheckCircle2, Globe, Cpu } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent } from '../content';
 
 export default function PlatformBar() {
-  const { platformBar } = strings;
+  const { platformBar } = uiStrings;
+  const { bookingChannels, operationsTools } = clientContent.platformBar;
 
   return (
     <div className="mt-14">
@@ -30,7 +31,7 @@ export default function PlatformBar() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {platformBar.bookingChannels.map((ch) => (
+            {bookingChannels.map((ch) => (
               <div
                 key={ch.name}
                 className="p-3 rounded-xl border border-outline-variant/40 flex sm:flex-col items-center justify-between sm:justify-center text-left sm:text-center transition-all duration-200 group hover:border-primary"
@@ -64,7 +65,7 @@ export default function PlatformBar() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {platformBar.operationsTools.map((tool) => (
+            {operationsTools.map((tool) => (
               <div
                 key={tool.name}
                 className="p-3 rounded-xl border border-outline-variant/40 flex sm:flex-col items-center justify-between sm:justify-center text-left sm:text-center transition-all duration-200 group hover:border-primary"

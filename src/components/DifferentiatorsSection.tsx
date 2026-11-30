@@ -6,7 +6,7 @@ import {
   Users,
   CheckCircle2
 } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings } from '../content';
 
 interface DifferentiatorsSectionProps {
   onOpenBooking?: () => void;
@@ -14,7 +14,7 @@ interface DifferentiatorsSectionProps {
 }
 
 export default function DifferentiatorsSection({}: DifferentiatorsSectionProps = {}) {
-  const { differentiators: d } = strings;
+  const { differentiators: d } = uiStrings;
 
   const getIcon = (name: string) => {
     switch (name) {

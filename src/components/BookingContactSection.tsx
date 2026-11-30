@@ -14,7 +14,7 @@ import {
   AlertCircle,
   Loader2
 } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent, getContactLinks } from '../content';
 import InternationalPhoneInput from './InternationalPhoneInput';
 import { validateInternationalPhone, composeWhatsAppLink } from '../utils/phoneUtils';
 
@@ -42,10 +42,10 @@ export default function BookingContactSection({
     onModeChange?.(mode);
   };
   const [copiedChannel, setCopiedChannel] = useState<'phone' | 'email' | null>(null);
-  const { bookingContact: bc } = strings;
-  const whatsAppLink = composeWhatsAppLink(bc.channels.whatsApp?.phone, bc.channels.whatsApp?.text);
-  const phoneTel = (bc.channels as any).phoneTel || (bc.channels.phoneNumber ? `tel:${bc.channels.phoneNumber.replace(/[^0-9+]/g, '')}` : undefined);
-  const emailMailto = (bc.channels as any).emailMailto || (bc.channels.operationalEmail ? `mailto:${bc.channels.operationalEmail}?subject=STR%20Co-Hosting%20Inquiry` : undefined);
+  const { bookingContact: bc } = uiStrings;
+  const { contact } = clientContent;
+  const { phoneTel, emailMailto } = getContactLinks(contact);
+  const whatsAppLink = composeWhatsAppLink(contact.whatsApp.phone, contact.whatsApp.text);
 
   // Calendar State
   const [selectedDate, setSelectedDate] = useState<string>('2026-10-06');
@@ -358,20 +358,20 @@ export default function BookingContactSection({
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
                         <span className="text-xs font-semibold text-on-surface">
-                          {bc.channels.whatsAppTitle}
+                          {bc.channelLabels.whatsAppTitle}
                         </span>
                         <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-primary-container text-on-primary-container font-medium">
-                          {bc.channels.whatsAppBadge}
+                          {bc.channelLabels.whatsAppBadge}
                         </span>
                       </div>
                       <p className="text-[11px] text-on-surface-variant truncate font-mono mt-0.5">
-                        {bc.channels.whatsAppDesc}
+                        {bc.channelLabels.whatsAppDesc}
                       </p>
                     </div>
                   </div>
                   <div className="flex items-center gap-1.5 text-on-surface-variant group-hover:text-primary transition-colors shrink-0 ml-2">
                     <span className="text-xs font-medium hidden sm:inline-block">
-                      {bc.channels.whatsAppAction}
+                      {bc.channelLabels.whatsAppAction}
                     </span>
                     <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </div>
@@ -379,7 +379,7 @@ export default function BookingContactSection({
 
                 {/* Direct Phone Thin Rectangular Card */}
                 <div
-                  onClick={() => handleCopyOrAction('phone', bc.channels.phoneNumber || '', phoneTel)}
+                  onClick={() => handleCopyOrAction('phone', contact.phoneNumber, phoneTel)}
                   className="p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/50 hover:border-primary/50 hover:bg-surface-container transition-all flex items-center justify-between group cursor-pointer"
                 >
                   <div className="flex items-center gap-3 min-w-0">
@@ -389,14 +389,14 @@ export default function BookingContactSection({
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
                         <span className="text-xs font-semibold text-on-surface">
-                          {bc.channels.phoneTitle}
+                          {bc.channelLabels.phoneTitle}
                         </span>
                         <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-surface-container-high text-on-surface-variant font-medium">
-                          {bc.channels.phoneBadge}
+                          {bc.channelLabels.phoneBadge}
                         </span>
                       </div>
                       <p className="text-[11px] text-on-surface-variant truncate font-mono mt-0.5">
-                        {bc.channels.phoneNumber}
+                        {contact.phoneNumber}
                       </p>
                     </div>
                   </div>
@@ -414,7 +414,7 @@ export default function BookingContactSection({
 
                 {/* Direct Email Thin Rectangular Card */}
                 <div
-                  onClick={() => handleCopyOrAction('email', bc.channels.operationalEmail || '', emailMailto)}
+                  onClick={() => handleCopyOrAction('email', contact.operationalEmail, emailMailto)}
                   className="p-3.5 rounded-xl bg-surface-container-low border border-outline-variant/50 hover:border-primary/50 hover:bg-surface-container transition-all flex items-center justify-between group cursor-pointer"
                 >
                   <div className="flex items-center gap-3 min-w-0">
@@ -424,14 +424,14 @@ export default function BookingContactSection({
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
                         <span className="text-xs font-semibold text-on-surface">
-                          {bc.channels.emailTitle}
+                          {bc.channelLabels.emailTitle}
                         </span>
                         <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-surface-container-high text-on-surface-variant font-medium">
-                          {bc.channels.emailBadge}
+                          {bc.channelLabels.emailBadge}
                         </span>
                       </div>
                       <p className="text-[11px] text-on-surface-variant truncate font-mono mt-0.5">
-                        {bc.channels.operationalEmail}
+                        {contact.operationalEmail}
                       </p>
                     </div>
                   </div>
@@ -690,7 +690,7 @@ export default function BookingContactSection({
                     <div className="p-4 rounded-2xl bg-transparent border border-outline-variant/40 max-w-md mx-auto text-xs text-on-surface-variant text-left space-y-1">
                       <p><strong className="text-on-surface">Host:</strong> {calendarForm.name}</p>
                       <p><strong className="text-on-surface">Time:</strong> {selectedDate} at {selectedTime}</p>
-                      <p><strong className="text-on-surface">Platform:</strong> {bc.channels.calendarWidgetProvider}</p>
+                      <p><strong className="text-on-surface">Platform:</strong> {contact.calendarWidgetProvider}</p>
                     </div>
                     <button
                       onClick={() => {

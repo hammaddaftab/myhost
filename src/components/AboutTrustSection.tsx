@@ -1,10 +1,11 @@
 import { SectionHeader } from './SectionHeader';
 import { ShieldCheck, Award, Lock, Laptop } from 'lucide-react';
-import { strings } from '../strings';
+import { uiStrings, clientContent } from '../content';
 import PlatformBar from './PlatformBar';
 
 export default function AboutTrustSection() {
-  const { aboutTrust: at } = strings;
+  const { aboutTrust: at } = uiStrings;
+  const { companyHistory, credentials } = clientContent.aboutTrust;
 
   const getCredentialIcon = (idx: number) => {
     switch (idx) {
@@ -33,13 +34,13 @@ export default function AboutTrustSection() {
             className="mx-auto items-center text-center"
           />
           <p className="text-sm sm:text-base text-on-surface-variant mt-3 leading-relaxed">
-            {at.companyHistory}
+            {companyHistory}
           </p>
         </div>
 
         {/* Credentials Grid */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {at.credentials.map((cred, idx) => (
+          {credentials.map((cred, idx) => (
             <div
               key={idx}
               className="p-6 rounded-2xl bg-transparent border border-outline-variant/40 text-left space-y-3"
